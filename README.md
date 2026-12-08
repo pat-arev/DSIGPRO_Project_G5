@@ -31,7 +31,7 @@ Note: `data/METR-LA.h5` (~54 MB) is excluded via `.gitignore`. Because `data/met
 
 If you want to start from the raw files instead of using the included `data/metr_la_ready.mat`:
 
-1. Download `METR-LA.h5` from the original DCRNN release (Li et al., 2018) and place it in `data/METR-LA.h5` (`data/adj_METR-LA.pkl` is already in this repo).
+1. Download `METR-LA.h5` from [Kaggle (METR-LA Dataset)](https://www.kaggle.com/datasets/annnnguyen/metr-la-dataset) (originally released with DCRNN by Li et al., 2018) and place it in `data/METR-LA.h5` (`data/adj_METR-LA.pkl` is already in this repo).
 2. Run the conversion script from the repo root:
 
 ```powershell
