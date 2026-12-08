@@ -1,0 +1,18 @@
+data.md
+Section_VI_Results_Summary.md
+data/METR-LA.h5
+
+# MATLAB
+*.asv
+*.m~
+*.autosave
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
